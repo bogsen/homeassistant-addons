@@ -1,6 +1,6 @@
 # Copy the original reflector without building or modifying its Rust source.
 FROM ghcr.io/xddxdd/sidestore-vpn:latest@sha256:077de9af996cae9d63803715f2eb54596d6e48a37069f9b15656990459c4c9d4 AS reflector
-FROM tailscale/tailscale:v1.104.7@sha256:72c1e19e0aedca96b8533bbb0b4368564410ff20b17e53b804eb6c1f04a31be4
+FROM tailscale/tailscale:v1.106.5@sha256:9119cc18a8d35d208f30dab95072c4311516c05f2419bc58b6f380008d10b387
 
 # Home Assistant OS provides nftables rather than legacy iptables tables.
 RUN apk add --no-cache bash jq \
