@@ -1,6 +1,6 @@
 # The multi-platform index selects the upstream image for the build architecture.
 # Do not use BUILD_FROM: newer Supervisors override it with the HA base image.
-FROM ghcr.io/bitxeno/atvloadly:v0.8.9@sha256:9e3e6cc4c1c16d15f40bb25eafbc76d1e2ac1627a99085c93e33ed825efb68d1
+FROM ghcr.io/bitxeno/atvloadly:v0.9.4@sha256:06de8007a3a846db77510e5c2c601e34f5cab39412bdf1d8aecb4c95d0a4063f
 
 ARG S6_OVERLAY_VERSION=3.2.3.2
 RUN apt-get update \
